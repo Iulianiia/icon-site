@@ -1,27 +1,88 @@
 import Header from '@/components/Header';
 import Image from "next/image";
+import { Leaf, Brush, Heart, Wheat, Sparkles, TreeDeciduous } from "lucide-react";
+import { Cinzel } from "next/font/google";
+import OrnamentDivider from "../components/Ornament";
+import WaveOrnament from "../components/WaveOrnament";
+import Diamond from "../components/DiamondOrnament";
+
 export default function Home() {
   return (
-    <main className="flex items-center gap-10 px-10 py-10 max-w-6xl mx-auto">
+      <main className="max-w-6xl mx-auto px-10 py-10 flex flex-col gap-10">
 
-      {/* Картинка */}
-      <Image
-        src="/russ.jpg"
-        alt="Ікона"
-        width={400}
-        height={400}
-        className="rounded-lg"
-      />
+        {/* ВЕРХ: текст зліва + ікона справа */}
+        <div className="flex justify-center items-start gap-20">
+          {/* ПРАВА КОЛОНКА (ікона) */}
+          <div className="flex flex-col">
+     
+              <div className="my-2">
+                <Diamond />
+              </div>
+            <Image
+              src="/russ.jpg"
+              alt="Ікона"
+              width={300}
+              height={300}
+              className="rounded-lg"
+            />
+            <div className="my-2">
+                <Diamond />
+              </div>
+          </div>
+          {/* ЛІВА КОЛОНКА (текст зверху вниз) */}
+          <div className="flex flex-col max-w-xl">
+            <h1 className="text-4xl font-bold text-[var(--text)] mb-4 text-center">
+              Orthodox Icon Painting
+            </h1>
+            <OrnamentDivider />
+            <h2 className="text-3xl mb-4 text-center">
+              created with prayer and inspiration
+            </h2>
 
-      {/* Текст */}
-      <div className="bg-[var(--ui-accent)] p-6 rounded-lg">
-        <ul className="space-y-2 text-lg text-[var(--text)]">
-          <li>Досвід роботи 25 років</li>
-          <li>Натуральні пігменти на яєчній емульсії</li>
-          <li>Липові дошки з паволокою та левкасом</li>
-          <li>Сусальнє золото</li>
-        </ul>
-      </div>
-    </main>
+            <div className="rounded-lg mb-6 bg-[var(--ui)] p-3">
+              Discover the timeless art of Orthodox iconography,
+              where spirituality meets creativity.
+              Each icon is a masterpiece created with devotion 
+              and craftsmanship, reflecting centuries of tradition and faith.
+              Icons are painted using natural pigments in egg tempera
+              on linden wood panels prepared with gesso.
+              Gold leaf adds a special spiritual light to each image.
+            </div>
+          </div>
+
+
+
+        </div>
+
+        {/* НИЗ: features в ряд */}
+        <div className="flex justify-between gap-6 flex-wrap">
+
+          <div className="feature flex flex-col items-center text-center">
+            <Wheat size={40} />
+            <h4>25 years of experience</h4>
+            <h2 className="text-sm font-medium">painstaking manual work</h2>
+          </div>
+
+          <div className="feature flex flex-col items-center text-center">
+            <Brush size={40} />
+            <h4>Natural pigments</h4>
+            <h2 className="text-sm font-medium">on egg yolk emulsion</h2>
+          </div>
+
+          <div className="feature flex flex-col items-center text-center">
+            <TreeDeciduous size={40} />
+            <h4>Linden boards</h4>
+            <h2 className="text-sm font-medium">with poppy and levkas</h2>
+          </div>
+
+          <div className="feature flex flex-col items-center text-center">
+            <Sparkles size={40} />
+            <h4>Gold leaf</h4>
+            <h2 className="text-sm font-medium" >is a symbol of paradise</h2>
+          </div>
+
+        </div>
+
+      </main>
   );
 }

@@ -2,22 +2,13 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "../components/Header";
-import { Inter } from "next/font/google";
 import localFont from "next/font/local";
+import { Cinzel } from "next/font/google";
 
-
-const inter = Inter({
+const gothic = Cinzel({
   subsets: ["latin"],
-  variable: "--font-inter",
-});
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  weight: ["400", "700"],
+  variable: "--font-gothic",
 });
 
 export const metadata: Metadata = {
@@ -33,9 +24,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${gothic.variable} h-full antialiased`}
     >
-      <body lang="uk" className={`${geistSans.variable}`}>
+      <body lang="en " className={`${gothic.variable}`}>
          <Header />
 
         {children}

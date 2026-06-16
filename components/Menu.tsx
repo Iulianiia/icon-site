@@ -4,20 +4,20 @@ export default function Menu({ setIsOpen }: { setIsOpen: (value: boolean) => voi
 
         <nav className="flex flex-col gap-4 p-6">
                 <Link href="/" onClick={() => setIsOpen(false)} className="font-bold text-lg">
-            Головна
+            Home
           </Link>
 
                 <Link href="/catalog" onClick={() => setIsOpen(false)} className="font-medium text-lg">
-            Каталог
+            Catalog
           </Link>
           <Link href="/delivery" onClick={() => setIsOpen(false)} className="font-medium text-lg">
-            Інформація про доставку
+            Information about delivery
           </Link>
           <Link href="/payment" onClick={() => setIsOpen(false)} className="font-medium text-lg">
-            Інформація про оплату
+            Information about payment
           </Link>
           <Link href="/order" onClick={() => setIsOpen(false)} className="font-medium text-lg">
-            Інформація про замовлення
+           Information about order
           </Link>
         </nav>
         

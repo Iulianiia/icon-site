@@ -5,7 +5,7 @@ export default function Header() {
  const [isOpen, setIsOpen] = React.useState(false);
   return (
     <header className="w-full bg-[#A7A6B0] px-10 py-1 flex items-center justify-between">
-      <h1 className=" font-title font-bold text-lg tracking-[0.4em]"> ПРАВОСЛАВНА ІКОНА</h1>
+      <h1 className=" font-title font-bold text-lg tracking-[0.4em]"> ORTODOX ICON</h1>
       <button onClick={() => setIsOpen(!isOpen)}   
       className=" text-2xl">
          ☰

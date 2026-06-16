@@ -29,11 +29,15 @@ body {
   background: var(--bg);
   color: var(--text);
 
-  font-family: var(--font-nyght);
+   font-family: var(--font-gothic);
   
 }
 
 .font-title {
-  font-family: var(--font-nyght);
+  font-family: var(--font-gothic);
   color: var(--text);
+}
+.feature svg {
+  color: #6d7f95;
+  stroke-width: 1.5;
 }
