@@ -1,8 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #ECEDE6;
+
+  --text: #343840;
+  --text-accent: #6498af;
+
+  --ui: #A7A6B0;
+  --ui-accent: #8CA9BD;
+
 }
 
 @theme inline {
@@ -20,7 +26,14 @@
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+
+  font-family: var(--font-nyght);
+  
+}
+
+.font-title {
+  font-family: var(--font-nyght);
+  color: var(--text);
 }
