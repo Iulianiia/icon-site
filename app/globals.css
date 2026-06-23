@@ -34,7 +34,7 @@ body {
   font-family: var(--font-body);
   
 }
-.font-title {
+h1, h2 , h3{
   font-family: var(--font-gothic); 
   color: var(--text);
 }

@@ -1,3 +1,4 @@
+"use client";
 import Header from '@/components/Header';
 import Image from "next/image";
 import { Leaf, Brush, Heart, Wheat, Sparkles, TreeDeciduous } from "lucide-react";
@@ -6,10 +7,11 @@ import "./globals.css";
 import OrnamentDivider from "../components/Ornament";
 import WaveOrnament from "../components/WaveOrnament";
 import Diamond from "../components/DiamondOrnament";
+import Link from "next/link";
 
 export default function Home() {
   return (
-      <main className="max-w-6xl mx-auto px-10 py-10 flex flex-col gap-2">
+      <main className="max-w-8xl mx-auto px-15 py-4 flex flex-col gap-2">
 
         {/* ВЕРХ: текст зліва + ікона справа */}
         <div className="flex justify-center items-start gap-15">
@@ -32,12 +34,12 @@ export default function Home() {
           </div>
           {/* ЛІВА КОЛОНКА (текст зверху вниз) */}
           <div className="flex flex-col max-w-xl gap-0">
-            <h1   className="text-4xl font-bold text-center">
+            <h1   className="text-4xl font-bold text-center ">
               Orthodox Icon Painting
             </h1>
             <OrnamentDivider />
 
-            <h2 className="text-4xl text-center">
+            <h2 className="text-3xl text-center ">
               created with prayer and inspiration
             </h2>
 
@@ -49,6 +51,23 @@ export default function Home() {
               Icons are painted using natural pigments in egg tempera
               on linden wood panels prepared with gesso.
               Gold leaf adds a special spiritual light to each image.
+            </div>
+            <Link className=" inline-flex w-fit 
+             bg-[var(--ui-accent)]
+             font-bold 
+             font-title
+             my-4
+             px-4 py-2 rounded-lg 
+             hover:bg-[var(--ui)] 
+             transition-colors"
+              href="/catalog">
+              Catalog →
+            </Link>
+            <div className="my-2">
+              <h2>Contact</h2>
+              <p>Phone: +380 50 123 4567</p>
+              <p>Email: oxana36@gmail.com</p>
+              <p>Oslo, Norway</p>
             </div>
           </div>
 

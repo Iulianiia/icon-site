@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "../components/Header";
 import localFont from "next/font/local";
 import { Cinzel } from "next/font/google";
+import BottomLine from "../components/BottomLine";
 
 const gothic = Cinzel({
   subsets: ["latin"],
@@ -32,6 +33,7 @@ export default function RootLayout({
          <Header />
 
         {children}
+        <BottomLine />
         </body>
     </html>
   );
