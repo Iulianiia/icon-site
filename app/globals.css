@@ -14,8 +14,6 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -24,17 +22,20 @@
     --foreground: #ededed;
   }
 }
-
+@layer components {
+  .font-title {
+    font-family: var(--font-gothic);
+  }
+}
 body {
   background: var(--bg);
   color: var(--text);
 
-   font-family: var(--font-gothic);
+  font-family: var(--font-body);
   
 }
-
 .font-title {
-  font-family: var(--font-gothic);
+  font-family: var(--font-gothic); 
   color: var(--text);
 }
 .feature svg {

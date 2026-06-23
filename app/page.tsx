@@ -2,16 +2,17 @@ import Header from '@/components/Header';
 import Image from "next/image";
 import { Leaf, Brush, Heart, Wheat, Sparkles, TreeDeciduous } from "lucide-react";
 import { Cinzel } from "next/font/google";
+import "./globals.css";
 import OrnamentDivider from "../components/Ornament";
 import WaveOrnament from "../components/WaveOrnament";
 import Diamond from "../components/DiamondOrnament";
 
 export default function Home() {
   return (
-      <main className="max-w-6xl mx-auto px-10 py-10 flex flex-col gap-10">
+      <main className="max-w-6xl mx-auto px-10 py-10 flex flex-col gap-2">
 
         {/* ВЕРХ: текст зліва + ікона справа */}
-        <div className="flex justify-center items-start gap-20">
+        <div className="flex justify-center items-start gap-15">
           {/* ПРАВА КОЛОНКА (ікона) */}
           <div className="flex flex-col">
      
@@ -27,19 +28,20 @@ export default function Home() {
             />
             <div className="my-2">
                 <Diamond />
-              </div>
+              </div> 
           </div>
           {/* ЛІВА КОЛОНКА (текст зверху вниз) */}
-          <div className="flex flex-col max-w-xl">
-            <h1 className="text-4xl font-bold text-[var(--text)] mb-4 text-center">
+          <div className="flex flex-col max-w-xl gap-0">
+            <h1   className="text-4xl font-bold text-center">
               Orthodox Icon Painting
             </h1>
             <OrnamentDivider />
-            <h2 className="text-3xl mb-4 text-center">
+
+            <h2 className="text-4xl text-center">
               created with prayer and inspiration
             </h2>
 
-            <div className="rounded-lg mb-6 bg-[var(--ui)] p-3">
+            <div className="rounded-lg bg-[var(--ui)]  p-3 my-2 " >
               Discover the timeless art of Orthodox iconography,
               where spirituality meets creativity.
               Each icon is a masterpiece created with devotion 

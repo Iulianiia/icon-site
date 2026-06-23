@@ -1,6 +1,6 @@
 export default function OrnamentDivider() {
   return (
-    <div className="flex justify-center my-8">
+    <div className="flex justify-center my-2">
       <svg
         width="300"
         height="40"
