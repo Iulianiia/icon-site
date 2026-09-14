@@ -2,8 +2,8 @@
 import React from 'react';
 export default function BottomLine() {
     return(
-        <div className="w-full bg-[var(--ui-accent)] sticky bottom-0 left-0 w-full  flex justify-center  p-1">
+        <footer className="fixed bottom-0 left-0 w-full bg-[var(--ui-accent)] flex justify-center p-1 z-40">
             <p className="text-[var(--text)] text-sm">© 2024 Ortodoz Icon. All rights reserved.</p>
-        </div>
+        </footer>
     )
 }

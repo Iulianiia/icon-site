@@ -2,21 +2,24 @@
 import Link from "next/link";
 import OrnamentDivider from "./Ornament";
 import Image from "next/image";
+import { useOrder } from "@/context/OrderContext";
 
-export default function Menu({ setIsOpen }: { setIsOpen: (value: boolean) => void }) {
+export default function Menu() {
+   const context = useOrder();
+   const order = context?.order;
     return (
 
         <><nav className="flex flex-col gap-4 p-6">
         <OrnamentDivider />
         <h3><Link
           href="/"
-          onClick={() => setIsOpen(false)}
+        
           className="hover:text-[var(--text-accent)] font-bold transition-colors"
         > Home</Link></h3>
 
         <h3> <Link
           href="/catalog"
-          onClick={() => setIsOpen(false)}
+        
           className="hover:text-[var(--text-accent)] font-bold transition-colors"
         >
           Catalog
@@ -24,7 +27,7 @@ export default function Menu({ setIsOpen }: { setIsOpen: (value: boolean) => voi
 
         <h3><Link
           href="/delivery"
-          onClick={() => setIsOpen(false)}
+        
           className="font-bold hover:text-[var(--text-accent)] transition-colors"
         >
           Info about delivery
@@ -32,15 +35,15 @@ export default function Menu({ setIsOpen }: { setIsOpen: (value: boolean) => voi
 
         <h3><Link
           href="/payment"
-          onClick={() => setIsOpen(false)}
+         
           className="font-bold text-lg hover:text-[var(--text-accent)] transition-colors"
         >
           Info about payment
         </Link></h3>
 
         <h3><Link
-          href="/order"
-          onClick={() => setIsOpen(false)}
+          href="/order/${encodeURIComponent(order.icon)}"
+         
           className="font-bold text-lg hover:text-[var(--text-accent)] transition-colors"
         >
           Info about order

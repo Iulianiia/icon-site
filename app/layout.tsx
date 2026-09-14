@@ -2,9 +2,12 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "../components/Header";
-import localFont from "next/font/local";
+import Sidebar from "../components/Sidebar";
 import { Cinzel } from "next/font/google";
 import BottomLine from "../components/BottomLine";
+import { OrderProvider } from "@/context/OrderContext";
+import Link from "next/link";
+import Image from "next/image";
 
 const gothic = Cinzel({
   subsets: ["latin"],
@@ -30,9 +33,13 @@ export default function RootLayout({
       lang="en"
         className={`${gothic.variable} ${bodyFont.variable} h-full antialiased`}>
        <body >
-         <Header />
 
-        {children}
+        {/* MAIN CONTENT */}
+        <OrderProvider>
+          <Header />
+          <Sidebar />
+          <main>{children}</main>
+        </OrderProvider>
         <BottomLine />
         </body>
     </html>
